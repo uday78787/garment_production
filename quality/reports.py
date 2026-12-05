@@ -5,7 +5,7 @@ from datetime import datetime
 import pandas as pd
 from django.http import HttpResponse
 
-from .models import InspectionDefect, QualityInspection
+from .models import InspectionDefect
 
 
 def get_quality_summary_dataframe(inspections):

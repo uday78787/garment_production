@@ -9,7 +9,6 @@ from planning.models import (
     OrderProcess,
     OrderProcessStep,
     ProcessBatch,
-    ProcessQualityCheck,
 )
 
 from .process_access import (

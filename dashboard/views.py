@@ -30,12 +30,11 @@ from django.utils import timezone
 from django.views.generic import TemplateView
 
 from accounts.mixins import AdminRequiredMixin, admin_required
-from master_data.models import Article, Factory, FactoryShift, LineShiftManpower, ProductionLine, ProductionLineShiftAssignment
+from master_data.models import Article, Factory, FactoryShift, LineShiftManpower, ProductionLine
 from planning.models import FactorySection, LineAssignment, ProcessBatch, ProductionOrder
-from planning.services.calculations import forecast_daily_output
 from planning.services import calculations as calc
 from production.models import DailyProductionEntry
-from quality.models import DefectMaster, HourlyLineCheck, HourlyLineCheckDetail, HourlyLineSummary
+from quality.models import DefectMaster, HourlyLineCheck, HourlyLineCheckDetail
 
 
 def _schedule_working_minutes(shift, hour_number):

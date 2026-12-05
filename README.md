@@ -162,6 +162,9 @@ Start Efficiency = 25%   Daily Growth = 5%   Max Efficiency = 60%
 
 ## Docker deployment
 
+For a complete step-by-step guide to hosting this project on a cloud VM with
+automatic HTTPS, see [Production deployment](docs/DEPLOYMENT.md).
+
 The Compose stack is prepared to run behind an **external HTTPS load balancer or
 reverse proxy**. The edge proxy must overwrite (not append or pass through
 untrusted client values for) `X-Forwarded-Proto`, forward HTTPS requests to the
